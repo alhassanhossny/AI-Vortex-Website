@@ -1,0 +1,73 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="imageGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e3f2fd;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bbdefb;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="analysisGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f3e5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e1bee7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fafafa"/>
+  
+  <!-- Image being analyzed -->
+  <rect x="50" y="50" width="120" height="80" rx="8" fill="url(#imageGradient)" stroke="#2196F3" stroke-width="2"/>
+  
+  <!-- Image content -->
+  <rect x="60" y="60" width="40" height="30" fill="#4CAF50" rx="4"/>
+  <rect x="110" y="60" width="40" height="30" fill="#FF9800" rx="4"/>
+  <rect x="60" y="100" width="40" height="20" fill="#9C27B0" rx="4"/>
+  <rect x="110" y="100" width="40" height="20" fill="#F44336" rx="4"/>
+  
+  <!-- Text in image -->
+  <text x="70" y="115" font-family="Arial, sans-serif" font-size="8" fill="white" font-weight="bold">TEXT</text>
+  <text x="120" y="115" font-family="Arial, sans-serif" font-size="8" fill="white" font-weight="bold">DATA</text>
+  
+  <!-- Analysis arrows -->
+  <path d="M 180 90 L 220 90" stroke="#FF5722" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <path d="M 180 100 L 220 100" stroke="#FF5722" stroke-width="3" marker-end="url(#arrowhead)"/>
+  
+  <!-- Analysis results -->
+  <rect x="230" y="30" width="120" height="120" rx="10" fill="url(#analysisGradient)" stroke="#9C27B0" stroke-width="2"/>
+  
+  <!-- Analysis content -->
+  <text x="240" y="50" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#333">Image Analysis</text>
+  
+  <!-- Detection boxes -->
+  <rect x="240" y="60" width="100" height="15" fill="rgba(76,175,80,0.2)" stroke="#4CAF50" stroke-width="1"/>
+  <text x="245" y="72" font-family="Arial, sans-serif" font-size="10" fill="#333">Object: Rectangle</text>
+  
+  <rect x="240" y="80" width="100" height="15" fill="rgba(255,152,0,0.2)" stroke="#FF9800" stroke-width="1"/>
+  <text x="245" y="92" font-family="Arial, sans-serif" font-size="10" fill="#333">Object: Rectangle</text>
+  
+  <rect x="240" y="100" width="100" height="15" fill="rgba(156,39,176,0.2)" stroke="#9C27B0" stroke-width="1"/>
+  <text x="245" y="112" font-family="Arial, sans-serif" font-size="10" fill="#333">Text: "TEXT"</text>
+  
+  <rect x="240" y="120" width="100" height="15" fill="rgba(244,67,54,0.2)" stroke="#F44336" stroke-width="1"/>
+  <text x="245" y="132" font-family="Arial, sans-serif" font-size="10" fill="#333">Text: "DATA"</text>
+  
+  <!-- AI processing indicator -->
+  <circle cx="200" cy="200" r="30" fill="rgba(33,150,243,0.1)" stroke="#2196F3" stroke-width="2"/>
+  <circle cx="200" cy="200" r="20" fill="rgba(33,150,243,0.2)"/>
+  <text x="200" y="205" font-family="Arial, sans-serif" font-size="16" fill="#2196F3" text-anchor="middle">AI</text>
+  
+  <!-- Processing lines -->
+  <line x1="170" y1="200" x2="150" y2="200" stroke="#2196F3" stroke-width="2"/>
+  <line x1="230" y1="200" x2="250" y2="200" stroke="#2196F3" stroke-width="2"/>
+  
+  <!-- Floating data points -->
+  <circle cx="140" cy="180" r="3" fill="#4CAF50"/>
+  <circle cx="260" cy="190" r="3" fill="#FF9800"/>
+  <circle cx="150" cy="220" r="3" fill="#9C27B0"/>
+  <circle cx="250" cy="210" r="3" fill="#F44336"/>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#FF5722"/>
+    </marker>
+  </defs>
+</svg> 

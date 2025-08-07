@@ -1,0 +1,87 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pdfGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f44336;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d32f2f;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="docGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2196f3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1976d2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sheetGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4caf50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#388e3c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fafafa"/>
+  
+  <!-- PDF Document -->
+  <rect x="50" y="50" width="60" height="80" rx="4" fill="url(#pdfGradient)"/>
+  <text x="80" y="95" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle">PDF</text>
+  <rect x="55" y="100" width="50" height="2" fill="white"/>
+  <rect x="55" y="105" width="40" height="2" fill="white"/>
+  <rect x="55" y="110" width="45" height="2" fill="white"/>
+  
+  <!-- Word Document -->
+  <rect x="130" y="50" width="60" height="80" rx="4" fill="url(#docGradient)"/>
+  <text x="160" y="95" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle">DOC</text>
+  <rect x="135" y="100" width="50" height="2" fill="white"/>
+  <rect x="135" y="105" width="40" height="2" fill="white"/>
+  <rect x="135" y="110" width="45" height="2" fill="white"/>
+  
+  <!-- Excel Sheet -->
+  <rect x="210" y="50" width="60" height="80" rx="4" fill="url(#sheetGradient)"/>
+  <text x="240" y="95" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle">XLS</text>
+  <rect x="215" y="100" width="50" height="2" fill="white"/>
+  <rect x="215" y="105" width="40" height="2" fill="white"/>
+  <rect x="215" y="110" width="45" height="2" fill="white"/>
+  
+  <!-- Processing arrows -->
+  <path d="M 320 90 L 340 90" stroke="#FF5722" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <path d="M 320 100 L 340 100" stroke="#FF5722" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <path d="M 320 110 L 340 110" stroke="#FF5722" stroke-width="3" marker-end="url(#arrowhead)"/>
+  
+  <!-- AI Processing Center -->
+  <circle cx="380" cy="100" r="25" fill="rgba(33,150,243,0.1)" stroke="#2196F3" stroke-width="2"/>
+  <text x="380" y="105" font-family="Arial, sans-serif" font-size="14" fill="#2196F3" text-anchor="middle">AI</text>
+  
+  <!-- Analysis Results -->
+  <rect x="50" y="180" width="300" height="80" rx="8" fill="rgba(156,39,176,0.1)" stroke="#9C27B0" stroke-width="2"/>
+  
+  <!-- PDF Analysis -->
+  <rect x="60" y="190" width="80" height="20" fill="rgba(244,67,54,0.2)" stroke="#F44336" stroke-width="1"/>
+  <text x="65" y="203" font-family="Arial, sans-serif" font-size="10" fill="#333">PDF: 3 pages</text>
+  
+  <!-- DOC Analysis -->
+  <rect x="150" y="190" width="80" height="20" fill="rgba(33,150,243,0.2)" stroke="#2196F3" stroke-width="1"/>
+  <text x="155" y="203" font-family="Arial, sans-serif" font-size="10" fill="#333">DOC: 2,450 words</text>
+  
+  <!-- XLS Analysis -->
+  <rect x="240" y="190" width="80" height="20" fill="rgba(76,175,80,0.2)" stroke="#4CAF50" stroke-width="1"/>
+  <text x="245" y="203" font-family="Arial, sans-serif" font-size="10" fill="#333">XLS: 15 rows</text>
+  
+  <!-- Summary -->
+  <rect x="60" y="220" width="260" height="30" fill="rgba(255,193,7,0.1)" stroke="#FFC107" stroke-width="1"/>
+  <text x="65" y="235" font-family="Arial, sans-serif" font-size="10" fill="#333">Summary: All documents processed successfully</text>
+  <text x="65" y="248" font-family="Arial, sans-serif" font-size="10" fill="#333">Key insights extracted and ready for analysis</text>
+  
+  <!-- Processing indicators -->
+  <circle cx="320" cy="140" r="4" fill="#4CAF50"/>
+  <circle cx="330" cy="140" r="4" fill="#FF9800"/>
+  <circle cx="340" cy="140" r="4" fill="#2196F3"/>
+  
+  <!-- Floating elements -->
+  <circle cx="30" cy="120" r="3" fill="#F44336" opacity="0.6"/>
+  <circle cx="370" cy="80" r="3" fill="#2196F3" opacity="0.6"/>
+  <circle cx="30" cy="200" r="3" fill="#4CAF50" opacity="0.6"/>
+  <circle cx="370" cy="220" r="3" fill="#FF9800" opacity="0.6"/>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#FF5722"/>
+    </marker>
+  </defs>
+</svg> 

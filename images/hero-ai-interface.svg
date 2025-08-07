@@ -1,0 +1,53 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.95" />
+      <stop offset="100%" style="stop-color:#f8f9ff;stop-opacity:0.95" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="400" fill="url(#bgGradient)"/>
+  
+  <!-- Floating elements -->
+  <circle cx="100" cy="80" r="20" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="500" cy="120" r="15" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="80" cy="320" r="25" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="520" cy="350" r="18" fill="rgba(255,255,255,0.1)"/>
+  
+  <!-- Main chat interface -->
+  <rect x="50" y="50" width="500" height="300" rx="20" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  
+  <!-- Header -->
+  <rect x="70" y="70" width="460" height="50" rx="10" fill="rgba(102,126,234,0.1)"/>
+  <circle cx="95" cy="95" r="15" fill="#667eea"/>
+  <text x="120" y="100" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">AI-Vortex Assistant</text>
+  <circle cx="500" cy="95" r="8" fill="#4CAF50"/>
+  
+  <!-- Chat messages -->
+  <!-- User message -->
+  <rect x="80" y="140" width="200" height="60" rx="15" fill="#667eea"/>
+  <text x="100" y="165" font-family="Arial, sans-serif" font-size="12" fill="white">Can you analyze this image?</text>
+  <text x="100" y="180" font-family="Arial, sans-serif" font-size="12" fill="white">I need help with...</text>
+  
+  <!-- AI message -->
+  <rect x="320" y="140" width="180" height="80" rx="15" fill="#f0f0f0"/>
+  <text x="340" y="165" font-family="Arial, sans-serif" font-size="12" fill="#333">I'd be happy to help!</text>
+  <text x="340" y="180" font-family="Arial, sans-serif" font-size="12" fill="#333">Please upload your image</text>
+  <text x="340" y="195" font-family="Arial, sans-serif" font-size="12" fill="#333">and I'll analyze it for you.</text>
+  
+  <!-- Image upload area -->
+  <rect x="80" y="240" width="420" height="80" rx="10" fill="rgba(102,126,234,0.1)" stroke="#667eea" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="280" y="275" font-family="Arial, sans-serif" font-size="14" fill="#667eea" text-anchor="middle">📷 Upload Image</text>
+  <text x="280" y="295" font-family="Arial, sans-serif" font-size="12" fill="#666" text-anchor="middle">Drag & drop or click to upload</text>
+  
+  <!-- Input area -->
+  <rect x="80" y="340" width="340" height="40" rx="20" fill="#f0f0f0"/>
+  <text x="100" y="365" font-family="Arial, sans-serif" font-size="14" fill="#999">Type your message...</text>
+  <circle cx="450" cy="360" r="15" fill="#667eea"/>
+  <text x="445" y="365" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">→</text>
+</svg> 

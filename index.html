@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-Vortex: The ultimate AI assistant with multimodal capabilities, image analysis, voice interaction, and file processing. Completely free during beta period.">
+    <title>AI-Vortex - Advanced AI Assistant | Free Beta</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-brain"></i>
+                <span>AI-Vortex</span>
+            </div>
+            <ul class="nav-menu">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#multimodal">Multimodal</a></li>
+                <li><a href="#use-cases">Use Cases</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+                <li class="hide-on-desktop"><a href="signin.html">Sign In</a></li>
+                <li class="hide-on-desktop"><a href="signup.html">Get Started</a></li>
+
+            </ul>
+
+            <div class="nav-buttons">
+                <button onclick="window.location.href='signin.html';" class="btn-secondary">Sign In</button>
+                <button onclick="window.location.href='signup.html';" class="btn-primary">Get Started</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    The Ultimate
+                    <span class="gradient-text">AI Assistant</span>
+                </h1>
+                <p class="hero-subtitle">
+                    AI-Vortex is the next-generation conversational AI that goes beyond text. Experience advanced multimodal AI with image analysis, voice interaction, file processing, and superior context understanding - all in one powerful platform.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary btn-large">
+                        <i class="fas fa-rocket"></i>
+                        Try Free Beta
+                    </button>
+                    <button class="btn-secondary btn-large">
+                        <i class="fas fa-play"></i>
+                        See Features
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10M+</span>
+                        <span class="stat-label">Conversations</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Languages</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="chat-interface">
+                    <div class="chat-header">
+                        <div class="chat-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="chat-info">
+                            <h4>AI-Vortex Assistant</h4>
+                            <span class="status">Online</span>
+                        </div>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="message user-message">
+                            <div class="message-content">
+                                <p>Can you help me analyze this image and create a summary?</p>
+                            </div>
+                        </div>
+                        <div class="message ai-message">
+                            <div class="message-content">
+                                <p>I'd be happy to help! I can see you've shared an image. Please upload it and I'll provide a detailed analysis and summary for you.</p>
+                                <div class="message-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-image"></i>
+                                        Upload Image
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" placeholder="Type your message...">
+                        <button class="send-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop&crop=center" alt="AI Interface Demo" class="hero-demo-img">
+                </div>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose AI-Vortex?</h2>
+                <p>Advanced features that go beyond traditional text-based AI assistants</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div class="feature-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center" alt="Visual AI Analysis" class="feature-img">
+                    </div>
+                    <h3>Visual AI</h3>
+                    <p>Unlike text-only AI assistants, AI-Vortex can see and analyze images, extract text from photos, and provide visual insights that traditional chatbots cannot.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <div class="feature-image">
+                        <img src="https://images.unsplash.com/photo-1594322436404-5a0526db4d13?w=400&h=300&fit=crop&crop=center" alt="Voice Interaction" class="feature-img">
+                    </div>
+                    <h3>Voice Interaction</h3>
+                    <p>Speak naturally with voice-to-text and receive audio responses. No more typing - just talk like you would with a human assistant.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-upload"></i>
+                    </div>
+                    <div class="feature-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=300&fit=crop&crop=center" alt="File Processing" class="feature-img">
+                    </div>
+                    <h3>File Processing</h3>
+                    <p>Upload and analyze PDFs, documents, spreadsheets, and more. AI-Vortex understands your files, not just your text.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="feature-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=300&fit=crop&crop=center" alt="Superior Context Understanding" class="feature-img">
+                    </div>
+                    <h3>Superior Context</h3>
+                    <p>Advanced memory and context understanding that maintains conversation flow better than other AI assistants across longer sessions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="feature-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center" alt="Fast Performance" class="feature-img">
+                    </div>
+                    <h3>Faster Responses</h3>
+                    <p>Optimized infrastructure delivers responses up to 3x faster than other AI platforms, with no waiting or queue times.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="feature-image">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop&crop=center" alt="Enhanced Privacy" class="feature-img">
+                    </div>
+                    <h3>Enhanced Privacy</h3>
+                    <p>Better data protection with local processing options and more granular privacy controls than most AI platforms offer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ChatGPT Features Section -->
+    <section id="chatgpt-features" class="chatgpt-features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Complete AI Assistant Features</h2>
+                <p>All the features you expect from modern AI assistants, plus advanced multimodal capabilities that take AI to the next level</p>
+            </div>
+            <div class="chatgpt-features-grid">
+                <!-- Text Generation & Writing -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=300&h=200&fit=crop&crop=center" alt="Text Generation & Writing" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Text Generation & Writing</h3>
+                    <ul>
+                        <li>Creative writing and storytelling</li>
+                        <li>Professional email drafting</li>
+                        <li>Blog posts and articles</li>
+                        <li>Social media content</li>
+                        <li>Academic essays and papers</li>
+                        <li>Marketing copy and ads</li>
+                        <li>Technical documentation</li>
+                        <li>Poetry and creative expression</li>
+                    </ul>
+                </div>
+
+                <!-- Code & Programming -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=300&h=200&fit=crop&crop=center" alt="Code & Programming" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Code & Programming</h3>
+                    <ul>
+                        <li>Code generation in multiple languages</li>
+                        <li>Debugging and error fixing</li>
+                        <li>Code review and optimization</li>
+                        <li>Algorithm explanations</li>
+                        <li>API documentation generation</li>
+                        <li>Database queries and design</li>
+                        <li>Web development assistance</li>
+                        <li>Mobile app development help</li>
+                    </ul>
+                </div>
+
+                <!-- Analysis & Research -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop&crop=center" alt="Analysis & Research" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Analysis & Research</h3>
+                    <ul>
+                        <li>Data analysis and interpretation</li>
+                        <li>Market research and insights</li>
+                        <li>Statistical analysis</li>
+                        <li>Trend identification</li>
+                        <li>Competitive analysis</li>
+                        <li>Financial data analysis</li>
+                        <li>Scientific research assistance</li>
+                        <li>Report generation</li>
+                    </ul>
+                </div>
+
+                <!-- Education & Learning -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1523240794102-9ebd0b1672d6?w=300&h=200&fit=crop&crop=center" alt="Education & Learning" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Education & Learning</h3>
+                    <ul>
+                        <li>Homework help and explanations</li>
+                        <li>Language learning assistance</li>
+                        <li>Study material creation</li>
+                        <li>Quiz and test preparation</li>
+                        <li>Concept explanations</li>
+                        <li>Research paper assistance</li>
+                        <li>Math problem solving</li>
+                        <li>Science experiment guidance</li>
+                    </ul>
+                </div>
+
+                <!-- Business & Productivity -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=300&h=200&fit=crop&crop=center" alt="Business & Productivity" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Business & Productivity</h3>
+                    <ul>
+                        <li>Business plan development</li>
+                        <li>Meeting summaries and notes</li>
+                        <li>Project management assistance</li>
+                        <li>Customer service responses</li>
+                        <li>Sales pitch creation</li>
+                        <li>Business strategy planning</li>
+                        <li>Process optimization</li>
+                        <li>Team collaboration tools</li>
+                    </ul>
+                </div>
+
+                <!-- Creative & Design -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&h=200&fit=crop&crop=center" alt="Creative & Design" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Creative & Design</h3>
+                    <ul>
+                        <li>Logo and brand concept ideas</li>
+                        <li>Website design suggestions</li>
+                        <li>Color scheme recommendations</li>
+                        <li>Typography advice</li>
+                        <li>Layout and composition tips</li>
+                        <li>Design brief creation</li>
+                        <li>Creative brainstorming</li>
+                        <li>Artistic inspiration</li>
+                    </ul>
+                </div>
+
+                <!-- Health & Wellness -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=200&fit=crop&crop=center" alt="Health & Wellness" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Health & Wellness</h3>
+                    <ul>
+                        <li>Fitness plan creation</li>
+                        <li>Nutrition advice and meal planning</li>
+                        <li>Mental health support</li>
+                        <li>Meditation and mindfulness guidance</li>
+                        <li>Sleep optimization tips</li>
+                        <li>Stress management techniques</li>
+                        <li>Workout routine design</li>
+                        <li>Wellness goal setting</li>
+                    </ul>
+                </div>
+
+                <!-- Travel & Lifestyle -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=300&h=200&fit=crop&crop=center" alt="Travel & Lifestyle" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Travel & Lifestyle</h3>
+                    <ul>
+                        <li>Travel itinerary planning</li>
+                        <li>Destination recommendations</li>
+                        <li>Budget travel tips</li>
+                        <li>Local culture insights</li>
+                        <li>Restaurant and activity suggestions</li>
+                        <li>Packing list creation</li>
+                        <li>Travel safety advice</li>
+                        <li>Cultural etiquette guidance</li>
+                    </ul>
+                </div>
+
+                <!-- Legal & Professional -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=300&h=200&fit=crop&crop=center" alt="Legal & Professional" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Legal & Professional</h3>
+                    <ul>
+                        <li>Contract review and drafting</li>
+                        <li>Legal document templates</li>
+                        <li>Compliance guidance</li>
+                        <li>Policy creation assistance</li>
+                        <li>Professional letter writing</li>
+                        <li>Resume and CV optimization</li>
+                        <li>Interview preparation</li>
+                        <li>Career advice and planning</li>
+                    </ul>
+                </div>
+
+                <!-- Entertainment & Media -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1489599835382-ac3c8a9c92e8?w=300&h=200&fit=crop&crop=center" alt="Entertainment & Media" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Entertainment & Media</h3>
+                    <ul>
+                        <li>Movie and book recommendations</li>
+                        <li>Script and screenplay writing</li>
+                        <li>Game design concepts</li>
+                        <li>Music composition ideas</li>
+                        <li>Podcast script creation</li>
+                        <li>Video content planning</li>
+                        <li>Social media strategy</li>
+                        <li>Content calendar creation</li>
+                    </ul>
+                </div>
+
+                <!-- Technology & Innovation -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=300&h=200&fit=crop&crop=center" alt="Technology & Innovation" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Technology & Innovation</h3>
+                    <ul>
+                        <li>AI and ML concept explanations</li>
+                        <li>Technology trend analysis</li>
+                        <li>Innovation strategy planning</li>
+                        <li>Product development ideas</li>
+                        <li>Technical architecture design</li>
+                        <li>Cybersecurity guidance</li>
+                        <li>Cloud computing advice</li>
+                        <li>Digital transformation planning</li>
+                    </ul>
+                </div>
+
+                <!-- Personal Development -->
+                <div class="chatgpt-feature-card">
+                    <div class="chatgpt-feature-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="chatgpt-feature-image">
+                        <img src="https://images.unsplash.com/photo-1523240794102-9ebd0b1672d6?w=300&h=200&fit=crop&crop=center" alt="Personal Development" class="chatgpt-feature-img">
+                    </div>
+                    <h3>Personal Development</h3>
+                    <ul>
+                        <li>Goal setting and planning</li>
+                        <li>Habit formation strategies</li>
+                        <li>Time management techniques</li>
+                        <li>Leadership skill development</li>
+                        <li>Communication improvement</li>
+                        <li>Public speaking preparation</li>
+                        <li>Confidence building exercises</li>
+                        <li>Life coaching guidance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Multimodal Section -->
+    <section id="multimodal" class="multimodal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Multimodal AI Capabilities</h2>
+                <p>Experience AI that can see, hear, and understand multiple types of content</p>
+            </div>
+            <div class="multimodal-grid">
+                <div class="multimodal-card">
+                    <div class="multimodal-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <div class="multimodal-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop&crop=center" alt="Image Analysis" class="multimodal-img">
+                    </div>
+                    <h3>Image Analysis</h3>
+                    <p>Upload images and get detailed descriptions, object recognition, text extraction, and visual analysis.</p>
+                    <div class="multimodal-demo" >
+                        <div class="demo-image">
+                            <i class="fas fa-upload"></i>
+                            <span>Upload Image</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="multimodal-card">
+                    <div class="multimodal-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="multimodal-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=300&h=200&fit=crop&crop=center" alt="Document Processing" class="multimodal-img">
+                    </div>
+                    <h3>Document Processing</h3>
+                    <p>Upload PDFs, Word documents, and other files for content extraction, summarization, and analysis.</p>
+                    <div class="multimodal-demo">
+                        <div class="demo-file">
+                            <i class="fas fa-file-pdf"></i>
+                            <span>Upload Document</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="multimodal-card">
+                    <div class="multimodal-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <div class="multimodal-image">
+                        <img src="https://images.unsplash.com/photo-1594322436404-5a0526db4d13?w=300&h=200&fit=crop&crop=center" alt="Voice Interaction" class="multimodal-img">
+                    </div>
+                    <h3>Voice Interaction</h3>
+                    <p>Speak naturally with voice-to-text input and receive audio responses for hands-free interaction.</p>
+                    <div class="multimodal-demo">
+                        <div class="demo-audio">
+                            <i class="fas fa-microphone"></i>
+                            <span>Voice Input</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="multimodal-card">
+                    <div class="multimodal-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="multimodal-image">
+                        <img src="https://images.unsplash.com/photo-1489599835382-ac3c8a9c92e8?w=300&h=200&fit=crop&crop=center" alt="Video Analysis" class="multimodal-img">
+                    </div>
+                    <h3>Video Analysis</h3>
+                    <p>Process video content for scene understanding, action recognition, and temporal analysis.</p>
+                    <div class="multimodal-demo">
+                        <div class="demo-video">
+                            <i class="fas fa-video"></i>
+                            <span>Upload Video</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section id="use-cases" class="use-cases">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Can You Do With AI-Vortex?</h2>
+                <p>Discover endless possibilities with our versatile AI assistant</p>
+            </div>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="use-case-image">
+                        <img src="https://images.unsplash.com/photo-1523240794102-9ebd0b1672d6?w=300&h=200&fit=crop&crop=center" alt="Education & Learning" class="use-case-img">
+                    </div>
+                    <h3>Education & Learning</h3>
+                    <ul>
+                        <li>Homework help and explanations</li>
+                        <li>Language learning assistance</li>
+                        <li>Research paper analysis</li>
+                        <li>Study material creation</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="use-case-image">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=300&h=200&fit=crop&crop=center" alt="Business & Productivity" class="use-case-img">
+                    </div>
+                    <h3>Business & Productivity</h3>
+                    <ul>
+                        <li>Email drafting and responses</li>
+                        <li>Report generation and analysis</li>
+                        <li>Meeting summaries and notes</li>
+                        <li>Data interpretation</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="use-case-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=300&h=200&fit=crop&crop=center" alt="Programming & Development" class="use-case-img">
+                    </div>
+                    <h3>Programming & Development</h3>
+                    <ul>
+                        <li>Code review and debugging</li>
+                        <li>Algorithm explanations</li>
+                        <li>Documentation generation</li>
+                        <li>Best practices guidance</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="use-case-image">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&h=200&fit=crop&crop=center" alt="Creative Writing" class="use-case-img">
+                    </div>
+                    <h3>Creative Writing</h3>
+                    <ul>
+                        <li>Story and script writing</li>
+                        <li>Content creation and editing</li>
+                        <li>Poetry and creative expression</li>
+                        <li>Marketing copy generation</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="use-case-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop&crop=center" alt="Data Analysis" class="use-case-img">
+                    </div>
+                    <h3>Data Analysis</h3>
+                    <ul>
+                        <li>Statistical analysis</li>
+                        <li>Trend identification</li>
+                        <li>Data visualization suggestions</li>
+                        <li>Insight generation</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="use-case-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=200&fit=crop&crop=center" alt="Personal Assistant" class="use-case-img">
+                    </div>
+                    <h3>Personal Assistant</h3>
+                    <ul>
+                        <li>Daily planning and scheduling</li>
+                        <li>Recipe suggestions and meal planning</li>
+                        <li>Travel recommendations</li>
+                        <li>Personal advice and support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pricing Plans</h2>
+                <p>Choose the perfect plan for your needs</p>
+            </div>
+            <div class="beta-banner">
+                <div class="beta-content">
+                    <i class="fas fa-star"></i>
+                    <h3>FREE BETA - NO PAYMENT REQUIRED!</h3>
+                    <p>While other AI platforms charge monthly fees, AI-Vortex is completely FREE during our beta period. Experience superior AI without the cost!</p>
+                </div>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card featured">
+                    <div class="pricing-header">
+                        <div class="beta-badge">FREE BETA</div>
+                        <h3>Free Beta</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">0</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>Completely free during beta period</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Unlimited conversations</li>
+                            <li><i class="fas fa-check"></i> All multimodal features</li>
+                            <li><i class="fas fa-check"></i> 50+ language support</li>
+                            <li><i class="fas fa-check"></i> File upload & analysis</li>
+                            <li><i class="fas fa-check"></i> Voice interaction</li>
+                            <li><i class="fas fa-check"></i> Priority support</li>
+                            <li><i class="fas fa-check"></i> Early access to new features</li>
+                        </ul>
+                    </div>
+                    <button class="btn-primary btn-full">Join Free Beta</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">19</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>Perfect for professionals</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Everything in Free Beta</li>
+                            <li><i class="fas fa-check"></i> Advanced customization</li>
+                            <li><i class="fas fa-check"></i> API access</li>
+                            <li><i class="fas fa-check"></i> Team collaboration</li>
+                            <li><i class="fas fa-check"></i> Advanced analytics</li>
+                            <li><i class="fas fa-check"></i> Priority customer support</li>
+                        </ul>
+                    </div>
+                    <button class="btn-secondary btn-full">Coming Soon</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>For large organizations</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Everything in Pro</li>
+                            <li><i class="fas fa-check"></i> Custom AI training</li>
+                            <li><i class="fas fa-check"></i> On-premise deployment</li>
+                            <li><i class="fas fa-check"></i> Advanced security</li>
+                            <li><i class="fas fa-check"></i> Dedicated support</li>
+                            <li><i class="fas fa-check"></i> SLA guarantees</li>
+                        </ul>
+                    </div>
+                    <button class="btn-secondary btn-full">Coming Soon</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about AI-Vortex</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How is AI-Vortex different from other AI assistants?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>AI-Vortex is a next-generation AI assistant that includes all standard AI features plus advanced multimodal capabilities. Unlike text-only AI assistants, AI-Vortex can analyze images, process files, handle voice interactions, and provides faster responses with better context understanding. Plus, it's completely free during our beta period!</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can AI-Vortex do everything other AI assistants can do?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! AI-Vortex includes all standard AI capabilities like text generation, code assistance, analysis, creative writing, and more. Additionally, AI-Vortex goes beyond traditional AI assistants with visual AI, voice interaction, file processing, and superior performance - all while being free during our beta.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is AI-Vortex?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>AI-Vortex is an advanced AI chat assistant that can understand and respond to text, images, audio, and files. It's designed to be your intelligent companion for various tasks, from simple conversations to complex problem-solving.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is AI-Vortex really free during the beta?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! During our free beta period, you can use all features of AI-Vortex completely free of charge. This includes unlimited conversations, multimodal features, and all advanced capabilities.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What types of files can I upload?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>AI-Vortex supports various file formats including PDFs, Word documents, Excel spreadsheets, PowerPoint presentations, images (JPG, PNG, GIF), audio files (MP3, WAV), and video files (MP4, MOV).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How secure is my data?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We take security seriously. All data is encrypted in transit and at rest. We don't store your conversations permanently, and you have full control over your data. Our security measures meet enterprise-grade standards.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I use AI-Vortex in multiple languages?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! AI-Vortex supports over 50 languages and can seamlessly switch between them during conversations. It maintains context and understanding across different languages.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How accurate are the responses?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>AI-Vortex uses state-of-the-art language models trained on vast datasets. While it strives for accuracy, it's always good practice to verify important information, especially for critical decisions or professional use.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>When will the beta end?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The free beta will continue for several months as we gather feedback and improve the platform. We'll provide advance notice before transitioning to paid plans, and beta users will receive special pricing.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I integrate AI-Vortex with my applications?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer API access for developers to integrate AI-Vortex into their applications. The API supports all multimodal features and can be customized for specific use cases.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Ready to Experience the Future of AI?</h2>
+                    <p>Join thousands of users who have discovered AI-Vortex for superior AI capabilities, multimodal features, and completely free access during our beta period.</p>
+                    <div class="contact-stats">
+                        <div class="contact-stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Active Users</span>
+                        </div>
+                        <div class="contact-stat">
+                            <span class="stat-number">1M+</span>
+                            <span class="stat-label">Conversations</span>
+                        </div>
+                        <div class="contact-stat">
+                            <span class="stat-number">4.9/5</span>
+                            <span class="stat-label">User Rating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Get Started Today</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Use Case</option>
+                                <option value="personal">Personal Use</option>
+                                <option value="business">Business</option>
+                                <option value="education">Education</option>
+                                <option value="development">Development</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">
+                            <i class="fas fa-rocket"></i>
+                            Start Free Beta
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>AI-Vortex</span>
+                    </div>
+                    <p>Advanced AI assistant that understands context, processes multiple formats, and delivers intelligent responses.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#multimodal">Multimodal</a></li>
+                        <li><a href="#use-cases">Use Cases</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Contact Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI-Vortex. All rights reserved. | Free Beta Program</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

@@ -1,0 +1,56 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="micGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff7043;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff5722;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4fc3f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#29b6f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fafafa"/>
+  
+  <!-- Microphone -->
+  <circle cx="200" cy="150" r="40" fill="url(#micGradient)"/>
+  <rect x="190" y="190" width="20" height="30" rx="10" fill="#ff5722"/>
+  <rect x="185" y="220" width="30" height="8" rx="4" fill="#ff5722"/>
+  
+  <!-- Microphone details -->
+  <circle cx="200" cy="150" r="25" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="200" cy="150" r="15" fill="rgba(255,255,255,0.5)"/>
+  
+  <!-- Sound waves -->
+  <path d="M 280 120 Q 300 100 320 120 Q 340 140 360 120" stroke="url(#waveGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+  <path d="M 280 140 Q 300 120 320 140 Q 340 160 360 140" stroke="url(#waveGradient)" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M 280 160 Q 300 140 320 160 Q 340 180 360 160" stroke="url(#waveGradient)" stroke-width="3" fill="none" opacity="0.4"/>
+  
+  <!-- Left sound waves -->
+  <path d="M 120 120 Q 100 100 80 120 Q 60 140 40 120" stroke="url(#waveGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+  <path d="M 120 140 Q 100 120 80 140 Q 60 160 40 140" stroke="url(#waveGradient)" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M 120 160 Q 100 140 80 160 Q 60 180 40 160" stroke="url(#waveGradient)" stroke-width="3" fill="none" opacity="0.4"/>
+  
+  <!-- Voice input text -->
+  <rect x="100" y="80" width="200" height="30" rx="15" fill="rgba(76,175,80,0.1)" stroke="#4CAF50" stroke-width="2"/>
+  <text x="200" y="100" font-family="Arial, sans-serif" font-size="12" fill="#4CAF50" text-anchor="middle">"Hello, how can you help me?"</text>
+  
+  <!-- AI response -->
+  <rect x="100" y="220" width="200" height="30" rx="15" fill="rgba(33,150,243,0.1)" stroke="#2196F3" stroke-width="2"/>
+  <text x="200" y="240" font-family="Arial, sans-serif" font-size="12" fill="#2196F3" text-anchor="middle">"I'm here to assist you!"</text>
+  
+  <!-- Processing indicator -->
+  <circle cx="200" cy="180" r="8" fill="#FFC107"/>
+  <circle cx="200" cy="180" r="4" fill="#FF9800"/>
+  
+  <!-- Floating elements -->
+  <circle cx="50" cy="80" r="4" fill="#4CAF50" opacity="0.6"/>
+  <circle cx="350" cy="90" r="4" fill="#2196F3" opacity="0.6"/>
+  <circle cx="60" cy="250" r="4" fill="#FF9800" opacity="0.6"/>
+  <circle cx="340" cy="240" r="4" fill="#9C27B0" opacity="0.6"/>
+  
+  <!-- Connection lines -->
+  <line x1="160" y1="150" x2="120" y2="150" stroke="#ff5722" stroke-width="2" opacity="0.3"/>
+  <line x1="240" y1="150" x2="280" y2="150" stroke="#ff5722" stroke-width="2" opacity="0.3"/>
+</svg> 

@@ -1,0 +1,79 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9c27b0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#673ab7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="neuronGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4fc3f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#29b6f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fafafa"/>
+  
+  <!-- Main brain structure -->
+  <ellipse cx="200" cy="150" rx="80" ry="60" fill="url(#brainGradient)" opacity="0.8"/>
+  
+  <!-- Brain hemispheres -->
+  <ellipse cx="180" cy="140" rx="35" ry="45" fill="rgba(255,255,255,0.1)"/>
+  <ellipse cx="220" cy="140" rx="35" ry="45" fill="rgba(255,255,255,0.1)"/>
+  
+  <!-- Neural network nodes -->
+  <circle cx="160" cy="120" r="6" fill="url(#neuronGradient)"/>
+  <circle cx="240" cy="120" r="6" fill="url(#neuronGradient)"/>
+  <circle cx="150" cy="150" r="6" fill="url(#neuronGradient)"/>
+  <circle cx="250" cy="150" r="6" fill="url(#neuronGradient)"/>
+  <circle cx="160" cy="180" r="6" fill="url(#neuronGradient)"/>
+  <circle cx="240" cy="180" r="6" fill="url(#neuronGradient)"/>
+  <circle cx="200" cy="110" r="6" fill="url(#neuronGradient)"/>
+  <circle cx="200" cy="190" r="6" fill="url(#neuronGradient)"/>
+  
+  <!-- Neural connections -->
+  <line x1="160" y1="120" x2="200" y2="110" stroke="#4FC3F7" stroke-width="2" opacity="0.6"/>
+  <line x1="240" y1="120" x2="200" y2="110" stroke="#4FC3F7" stroke-width="2" opacity="0.6"/>
+  <line x1="150" y1="150" x2="160" y2="120" stroke="#4FC3F7" stroke-width="2" opacity="0.6"/>
+  <line x1="250" y1="150" x2="240" y2="120" stroke="#4FC3F7" stroke-width="2" opacity="0.6"/>
+  <line x1="160" y1="180" x2="150" y2="150" stroke="#4FC3F7" stroke-width="2" opacity="0.6"/>
+  <line x1="240" y1="180" x2="250" y2="150" stroke="#4FC3F7" stroke-width="2" opacity="0.6"/>
+  <line x1="200" y1="190" x2="160" y2="180" stroke="#4FC3F7" stroke-width="2" opacity="0.6"/>
+  <line x1="200" y1="190" x2="240" y2="180" stroke="#4FC3F7" stroke-width="2" opacity="0.6"/>
+  <line x1="200" y1="110" x2="200" y2="190" stroke="#4FC3F7" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Data flow indicators -->
+  <circle cx="120" cy="100" r="4" fill="#4CAF50" opacity="0.8">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="280" cy="100" r="4" fill="#FF9800" opacity="0.8">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+  </circle>
+  <circle cx="100" cy="200" r="4" fill="#2196F3" opacity="0.8">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2s" repeatCount="indefinite" begin="1s"/>
+  </circle>
+  <circle cx="300" cy="200" r="4" fill="#F44336" opacity="0.8">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2s" repeatCount="indefinite" begin="1.5s"/>
+  </circle>
+  
+  <!-- Processing waves -->
+  <circle cx="200" cy="150" r="90" fill="none" stroke="#9C27B0" stroke-width="1" opacity="0.3">
+    <animate attributeName="r" values="90;110;90" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;0.1;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- AI Label -->
+  <text x="200" y="250" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#9C27B0" text-anchor="middle">Advanced AI Processing</text>
+  
+  <!-- Context indicators -->
+  <rect x="50" y="50" width="80" height="20" rx="10" fill="rgba(76,175,80,0.1)" stroke="#4CAF50" stroke-width="1"/>
+  <text x="90" y="63" font-family="Arial, sans-serif" font-size="10" fill="#4CAF50" text-anchor="middle">Context</text>
+  
+  <rect x="270" y="50" width="80" height="20" rx="10" fill="rgba(255,152,0,0.1)" stroke="#FF9800" stroke-width="1"/>
+  <text x="310" y="63" font-family="Arial, sans-serif" font-size="10" fill="#FF9800" text-anchor="middle">Memory</text>
+  
+  <rect x="50" y="230" width="80" height="20" rx="10" fill="rgba(33,150,243,0.1)" stroke="#2196F3" stroke-width="1"/>
+  <text x="90" y="243" font-family="Arial, sans-serif" font-size="10" fill="#2196F3" text-anchor="middle">Learning</text>
+  
+  <rect x="270" y="230" width="80" height="20" rx="10" fill="rgba(244,67,54,0.1)" stroke="#F44336" stroke-width="1"/>
+  <text x="310" y="243" font-family="Arial, sans-serif" font-size="10" fill="#F44336" text-anchor="middle">Analysis</text>
+</svg> 
